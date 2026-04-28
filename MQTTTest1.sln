@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.34031.104
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MQTTTest1", "MQTTTest1.csproj", "{387FA2F7-DF01-4540-96B4-E67F09085AE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{387FA2F7-DF01-4540-96B4-E67F09085AE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{387FA2F7-DF01-4540-96B4-E67F09085AE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{387FA2F7-DF01-4540-96B4-E67F09085AE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{387FA2F7-DF01-4540-96B4-E67F09085AE9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {48C6C642-D3B8-4F1D-9010-474E88D982D2}
+	EndGlobalSection
+EndGlobal
